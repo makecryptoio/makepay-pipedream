@@ -1,0 +1,27 @@
+{
+  "name": "@makepay/pipedream-components",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Pipedream components for MakePay workflow automation.",
+  "license": "MIT",
+  "homepage": "https://github.com/makecryptoio/makepay-pipedream",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/makecryptoio/makepay-pipedream.git"
+  },
+  "scripts": {
+    "test": "node --test",
+    "validate": "node scripts/validate.mjs && node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "pipedream",
+    "makepay",
+    "payments",
+    "automation",
+    "components"
+  ]
+}
+
